@@ -7,4 +7,4 @@ def escape_sql_like(value: str, *, escape: str = "\\") -> str:
         raise TypeError("value and escape must be strings")
     if len(escape) != 1:
         raise ValueError("escape must be one character")
-    return value.replace(escape, escape + escape).replace("%", escape + "%").replace("_", escape + "_")
+    return "".join(escape + char if char in (escape, "%", "_") else char for char in value)
