@@ -4,6 +4,16 @@ import unittest
 from examples.python.percentile import percentile
 
 class PercentileTests(unittest.TestCase):
+    def test_large_opposite_sign_samples(self):
+        self.assertEqual(percentile([-1e308, 1e308], 50), 0)
+        self.assertEqual(percentile([-1e308, 1e308], 0), -1e308)
+        self.assertEqual(percentile([-1e308, 1e308], 100), 1e308)
+
+    def test_rejects_nonfinite_samples(self):
+        for value in (float('nan'), float('inf'), float('-inf')):
+            with self.assertRaises(ValueError):
+                percentile([1, value], 50)
+
     def test_interpolation_and_endpoints(self):
         data = [40, 10, 30, 20]
         self.assertEqual(percentile(iter(data), 25), 17.5)
