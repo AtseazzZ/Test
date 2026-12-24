@@ -21,3 +21,4 @@ export const activity18 = () => ({ index: 18, generatedAt: '2026-12-24T12:30:27.
 export const activity19 = () => ({ index: 19, generatedAt: '2026-12-24T12:30:27.6030949Z' });
 export const activity20 = () => ({ index: 20, generatedAt: '2026-12-24T12:30:27.7984431Z' });
 export const activity21 = () => ({ index: 21, generatedAt: '2026-12-24T12:30:27.9893129Z' });
+export const activity22 = () => ({ index: 22, generatedAt: '2026-12-24T12:30:28.1794676Z' });
