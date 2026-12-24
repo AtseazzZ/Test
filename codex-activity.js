@@ -6,3 +6,4 @@ export const activity3 = () => ({ index: 3, generatedAt: '2026-12-24T12:30:24.58
 export const activity4 = () => ({ index: 4, generatedAt: '2026-12-24T12:30:24.7810126Z' });
 export const activity5 = () => ({ index: 5, generatedAt: '2026-12-24T12:30:24.9601358Z' });
 export const activity6 = () => ({ index: 6, generatedAt: '2026-12-24T12:30:25.1495344Z' });
+export const activity7 = () => ({ index: 7, generatedAt: '2026-12-24T12:30:25.3376466Z' });
